@@ -1,0 +1,21 @@
+project:
+  name: ml-cancer-production
+  version: 1.0
+
+data:
+  raw_path: data/raw/breast_cancer.csv
+  processed_train_path: data/processed/train.csv
+  processed_test_path: data/processed/test.csv
+  test_size: 0.2
+  random_state: 42
+
+model:
+  type: logistic_regression
+  save_path: models/cancer_pipeline_v1.joblib
+
+training:
+  cv_folds: 5
+
+api:
+  host: 0.0.0.0
+  port: 8000
